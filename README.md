@@ -14,6 +14,20 @@ A Python-based network monitoring application that measures network connectivity
 - Filter monitoring history by date.
 - Display network health indicators.
 
+## Dashboard Preview
+
+The Network Monitoring Tool includes an interactive Streamlit dashboard for monitoring network performance, reviewing historical results and comparing destinations.
+
+The screenshots below use fictional sample data.
+
+### Dashboard Overview
+
+![Dashboard overview showing network health and performance metrics](screenshots/dashboard.png)
+
+### Historical Analysis
+
+![Historical latency chart and monitoring session history](screenshots/historical-analysis.png)
+
 ## Technologies Used
 
 - Python
@@ -26,6 +40,9 @@ A Python-based network monitoring application that measures network connectivity
 
 ```text
 Network-Monitor/
+├── screenshots/
+│   ├── dashboard.png
+│   └── historical-analysis.png
 ├── main.py
 ├── network_monitor.py
 ├── app.py
